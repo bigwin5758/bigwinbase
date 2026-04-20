@@ -1,0 +1,25 @@
+{
+  "language": "Solidity",
+  "sources": {
+    "BigWinBase.sol": {
+      "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\n\nimport \"@openzeppelin/contracts/token/ERC20/ERC20.sol\";\n\ncontract BigWinBase is ERC20 {\n    constructor() ERC20(\"BigWinBase\", \"BWB\") {\n        _mint(msg.sender, 100000000 * 10 ** decimals());\n    }\n}"
+    }
+  },
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "paris",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "metadata"
+        ]
+      }
+    }
+  }
+}
